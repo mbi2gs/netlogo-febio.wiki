@@ -49,7 +49,7 @@ One cycle of the simulation follows these steps:
 
 ## THINGS TO NOTICE
 
-Eventually the system reaches a sort of oscillating equilibrium. You can see example output in [this video] (https://www.youtube.com/watch?v=k6zIsUaqraE&feature=youtu.be) (hosted on YouTube)
+Eventually the system reaches a sort of oscillating equilibrium. You can see example output in [this video] (https://www.youtube.com/watch?v=k6zIsUaqraE&feature=youtu.be) (hosted on YouTube).
 
 ## THINGS TO TRY
 
