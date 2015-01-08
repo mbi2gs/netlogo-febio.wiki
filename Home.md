@@ -18,20 +18,31 @@ The communication between NetLogo and FEBio is essentially a text-processing pro
 This is a 2D simulation of a square of elastic material ("Mooney-Rivlin solid" in FEBio). The square is divided into 30x30 patches in NetLogo, corresponding to 30x30 elements in FEBio. Two material types ("1" and "2") were defined in an FEBio simulation file beforehand, one stiffer, and one more elastic. As the simulation progresses, the patches change material based on the stress they experience. The time step is also defined beforehand in the FEBio simulation file (which I created through the FEBio GUI).
 
 One cycle of the simulation follows these steps:
+
 1) NetLogo updates the material composition of each patch based on the current strain experienced. The update rule causes a patch to adopt material "1" if its strain is greater than the average strain of its neighbors. Otherwise, it adopts material "2".
+
 2) The new material for each patch is written to a text file
+
 3) NetLogo calls a Python script ("updateFEBioSim.py") that re-writes the FEBio simulation file with the new material IDs as determined in steps 1 and 2
+
 4) NetLogo calls FEBio, and runs the FEBio simulation. Results from the simulation are written to "dataFile.txt", as defined in the simulation file under the "<Output>" elements
+
 5) NetLogo calls a Python script that parses the simulation results (the strain from the last time step) in "dataFile.txt", and re-writes them to a new file, in the correct order for NetLogo to read in and assign to patches
+
 6) NetLogo reads in the new strains and updates the patch colors
 
 ## HOW TO USE IT
 
 1) Install NetLogo
+
 2) Install Python
+
 3) Download FEBio and put the executable in a folder called "FEBio1p8". Put that folder in the same directory with the NetLogo file "testNL_and_FEBio.nlogo"
+
 4) Open "testNL_and_FEBio.nlogo"
+
 5) Press the "Setup" button
+
 6) Press the "Go" button to advance one or more time steps. 
 
 ## THINGS TO NOTICE
