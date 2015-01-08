@@ -62,6 +62,8 @@ This simulation was tested on a Windows 7 machine, running NetLogo 5.0.4, FEBio 
 This example was prepared by Matt Biggs (mb3ad[at]virginia[dot]edu).
 
 FEBio: http://febio.org/febio/
+
 NetLogo: https://ccl.northwestern.edu/netlogo/
+
 Python: https://www.python.org/
 
