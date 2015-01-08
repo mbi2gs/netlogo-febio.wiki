@@ -1,6 +1,8 @@
 ## netlogo-febio
 A set of example scripts to integrate the Netlogo and FEBio modeling frameworks
 
+## DOWNLOAD
+[Download as .zip] (https://github.com/mbi2gs/netlogo-febio/archive/master.zip)
 ## WHAT IS IT?
 
 An example of how to integrate FEBio (a software package for finite element analysis) and NetLogo (a software package for agent-based modeling). 
